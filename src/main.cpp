@@ -1,18 +1,28 @@
 #include <Arduino.h>
 #include "LED.h"
 
-Led LedVerde(21);
+Led LedVerde(20);
+
+const uint8_t PinBotaoBoot = 0;
 
 void setup()
 {
-
+  pinMode(PinBotaoBoot, INPUT_PULLUP);
 
 }
 
 void loop()
 {
-  LedVerde.Acender();
-  delay(5000);
-  LedVerde.Apagar();
-  delay(2000);
+  LedVerde.Update();
+
+  bool EstadoAtualBotaoBoot = digitalRead(PinBotaoBoot);
+  static bool EstadoAnteriorBotaoBoot = HIGH;
+
+  if(EstadoAnteriorBotaoBoot && !EstadoAtualBotaoBoot)
+  {
+    LedVerde.Ascender(3000);
+  }
+  EstadoAnteriorBotaoBoot = EstadoAtualBotaoBoot;
+
+
 }

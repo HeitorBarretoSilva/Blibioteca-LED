@@ -5,28 +5,49 @@ Led::Led(uint8_t Pin)
     Pino = Pin;
     Estado = LOW;
     pinMode(Pino, OUTPUT);
-    digitalWrite(Pino, Estado);
+
 }
 
-void Led::Acender()
+void Led::Ascender(uint32_t TempoLigado)
 {
     Estado = HIGH;
-    digitalWrite(Pino, Estado);
+    ApagarNoTempo = true;
+    ApagarNoMomento = millis() + TempoLigado;
 }
 
 void Led::Apagar()
 {
     Estado = LOW;
-    digitalWrite(Pino, Estado);
+
 }
 
 void Led::Alternar()
 {
     Estado = !Estado;
-    digitalWrite(Pino, Estado);
+
 }
 
-void Led::Piscar()
+void Led::SetEstado(bool Estado)
 {
-    
+    this-> Estado = Estado;
+
+}
+
+uint8_t Led::GetPino()
+{
+    return Pino;
+}
+
+void Led::Update()
+{
+    if(ApagarNoTempo)
+    {
+        if (millis() >= ApagarNoMomento)
+        {
+            Estado = LOW;
+            ApagarNoTempo = false;
+        }
+        
+    }
+    digitalWrite(Pino, Estado);
 }

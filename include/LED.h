@@ -9,13 +9,15 @@ class Led
     private:
         uint8_t Pino;
         bool Estado;
+        bool ApagarNoTempo;
+        uint32_t ApagarNoMomento;
 
 
     public:
         Led(uint8_t Pin); //METODO CONSTRUTOR
 
-        void Acender();
-        void Acender(uint32_t TempoLigado);
+        void Ascender();
+        void Ascender(uint32_t TempoLigado);
 
         void Apagar();
 
@@ -29,7 +31,7 @@ class Led
 
         uint8_t GetPino(); 
 
-
+        void Update();
 
 };
 
