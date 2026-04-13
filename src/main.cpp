@@ -20,7 +20,7 @@ void loop()
 
   if(EstadoAnteriorBotaoBoot && !EstadoAtualBotaoBoot)
   {
-    LedVerde.Ascender(3000);
+    LedVerde.Piscar(0);
   }
   EstadoAnteriorBotaoBoot = EstadoAtualBotaoBoot;
 
