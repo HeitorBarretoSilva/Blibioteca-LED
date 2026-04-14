@@ -5,7 +5,8 @@
             "includePath": [
                 "${workspaceFolder}/**",
                 "C:/Users/48306123808/.platformio/packages/framework-arduinoespressif32/cores/esp32",
-                "C:/Users/48306123808/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include"
+                "C:/Users/48306123808/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include",
+                "C:/Users/48306123808/.platformio/packages/framework-arduinoespressif32/tools/sdk/esp32s3/include/freertos/include/esp_additions/freertos"
             ],
             "defines": [
                 "_DEBUG",
