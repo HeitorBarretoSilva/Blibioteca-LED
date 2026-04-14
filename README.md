@@ -15,3 +15,13 @@ O funcionamento é sem o uso de `delay()`., Por isso a função `update()` deve 
 ---
 
 ## Estrutura da blibioteca
+
+````text
+LED/
+├ Examples
+├ License
+├ README
+├ src
+│    ├ LED
+│    └ LED
+└library 
