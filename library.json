@@ -1,0 +1,15 @@
+{
+ "nome" : "LED",
+ "version" : "1.0.0",
+ "description" : "Blibioteca para controle não bloqueante de LED com suporte a ligar, Desligar, Alternar, Temporização e piscadas.",
+ "keywords" : ["LED", "Arduino", "esp32", "non-blocking"],
+ "authors" : [
+    {
+        "nome" : "Heitor Barreto Silva"
+
+    }   ],
+    "license" : "MIT",
+    "frameworks" : "Arduino",
+    "platforms" : "*",
+    "headers" : "LED.h" 
+}
